@@ -62,8 +62,9 @@ if(isset($_GET['email']) && isset($_GET['vKey'])){
               $mail->Port=587;
               $mail->SMTPAuth=true;
               $mail->SMTPSecure='tls';
-              $mail->Username='rml.ditik69@gmail.com';
-              $mail->Password='ctmphkvhwufgsbvv';
+              $mailConfig=require __DIR__.'/mail-config.php';
+              $mail->Username=$mailConfig['username'];
+              $mail->Password=$mailConfig['password'];
               $mail->setFrom('email account', 'OTP Verification');
               $mail->addAddress($email);
               $mail->isHTML(true);
@@ -147,8 +148,9 @@ if(isset($_GET['email']) && isset($_GET['vKey'])){
                           $mail->Port=587;
                           $mail->SMTPAuth=true;
                           $mail->SMTPSecure='tls';
-                          $mail->Username='rml.ditik69@gmail.com';
-                          $mail->Password='ctmphkvhwufgsbvv';
+                          $mailConfig=require __DIR__.'/mail-config.php';
+                          $mail->Username=$mailConfig['username'];
+                          $mail->Password=$mailConfig['password'];
                           $mail->setFrom('email account', 'OTP Verification');
                           $mail->addAddress($email);
                           $mail->isHTML(true);
@@ -235,8 +237,9 @@ if(isset($_GET['email']) && isset($_GET['vKey'])){
             $mail->SMTPAuth=true;
             $mail->SMTPSecure='tls';
           
-            $mail->Username='rml.ditik69@gmail.com';
-            $mail->Password='ctmphkvhwufgsbvv';
+            $mailConfig=require __DIR__.'/mail-config.php';
+            $mail->Username=$mailConfig['username'];
+            $mail->Password=$mailConfig['password'];
           
             $mail->setFrom('email account', 'OTP Verification');
             $mail->addAddress($email);

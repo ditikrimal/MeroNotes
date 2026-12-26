@@ -62,8 +62,9 @@ if(mysqli_num_rows($result)>0){
   $mail->Port=587;
   $mail->SMTPAuth=true;
   $mail->SMTPSecure='tls';
-  $mail->Username='rml.ditik69@gmail.com';
-  $mail->Password='ctmphkvhwufgsbvv';
+  $mailConfig=require __DIR__.'/mail-config.php';
+  $mail->Username=$mailConfig['username'];
+  $mail->Password=$mailConfig['password'];
   $mail->setFrom('email account', 'OTP Verification');
   $mail->addAddress($_POST["email"]);
   $mail->isHTML(true);

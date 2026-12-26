@@ -16,8 +16,9 @@
   $mail->SMTPAuth=true;
   $mail->SMTPSecure='tls';
 
-  $mail->Username='ctit22.dit@ismt.edu.np';
-  $mail->Password='Capitan Roger@69';
+  $mailConfig=require __DIR__.'/mail-config.php';
+  $mail->Username=$mailConfig['username'];
+  $mail->Password=$mailConfig['password'];
 
   $mail->setFrom('email account', 'OTP Verification');
   $mail->addAddress($sesMail);

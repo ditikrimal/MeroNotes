@@ -42,7 +42,7 @@ PHP, MySQL, jQuery and AJAX, PHPMailer, and the SB Admin 2 theme for the admin p
    CREATE TABLE footercontent (brandName VARCHAR(100), location VARCHAR(150), contactNumber VARCHAR(20), contactMail VARCHAR(150), footerAbout TEXT);
    INSERT INTO footercontent VALUES ('Mero Notes', 'Kathmandu', '9800000000', 'hello@example.com', 'About this site');
    ```
-4. To send verification emails, put your own SMTP login in `register.php`, `otpVerify.php` and `resendOTP.php`.
+4. To send verification emails, copy `mail-config.example.php` to `mail-config.php` and put your own Gmail address and app password in it.
 5. Open `http://localhost/demosite3fnl/index.php`. The admin panel is at `/admin_panel/notes.php`.
 
 ## Files
